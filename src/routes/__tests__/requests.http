@@ -1,0 +1,200 @@
+
+# BRANDS
+
+### Create brand
+POST http://localhost:3000/api/brands
+Content-Type: application/json
+
+{
+  "name": "Nike"
+}
+
+### Get all brands
+GET http://localhost:3000/api/brands
+
+### Get brand by ID
+GET http://localhost:3000/api/brands/1
+
+### Update brand
+PUT http://localhost:3000/api/brands/1
+Content-Type: application/json
+
+{
+  "name": "Adidas"
+}
+
+### Delete brand
+DELETE http://localhost:3000/api/brands/1
+
+
+# TYPES
+
+### Create type
+POST http://localhost:3000/api/types
+Content-Type: application/json
+
+{
+  "name": "Shoes"
+}
+
+### Get all types
+GET http://localhost:3000/api/types
+
+### Get type by ID
+GET http://localhost:3000/api/types/1
+
+### Update type
+PUT http://localhost:3000/api/types/1
+Content-Type: application/json
+
+{
+  "name": "Clothes"
+}
+
+### Delete type
+DELETE http://localhost:3000/api/types/1
+
+# CATEGORIES
+
+### Create category
+POST http://localhost:3000/api/categories
+Content-Type: application/json
+
+{
+  "name": "Sportwear"
+}
+
+### Get all categories
+GET http://localhost:3000/api/categories
+
+### Get category by ID
+GET http://localhost:3000/api/categories/1
+
+### Update category
+PUT http://localhost:3000/api/categories/1
+Content-Type: application/json
+
+{
+  "name": "Casual"
+}
+
+### Delete category
+DELETE http://localhost:3000/api/categories/1
+
+# WAREHOUSES
+
+### Create warehouse
+POST http://localhost:3000/api/warehouses
+Content-Type: application/json
+
+{
+  "location": "Berlin",
+  "capacity": 1000
+}
+
+### Get all warehouses
+GET http://localhost:3000/api/warehouses
+
+### Get warehouse by ID
+GET http://localhost:3000/api/warehouses/1
+
+### Update warehouse
+PUT http://localhost:3000/api/warehouses/1
+Content-Type: application/json
+
+{
+  "location": "Munich",
+  "capacity": 2000
+}
+
+### Delete warehouse
+DELETE http://localhost:3000/api/warehouses/1
+
+# PRODUCTS
+
+### Create product
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+  "name": "Air Max",
+  "price": 150,
+  "brandId": 1,
+  "typeId": 1,
+  "categoryId": 1
+}
+
+### Get all products
+GET http://localhost:3000/api/products
+
+### Get product by ID
+GET http://localhost:3000/api/products/1
+
+### Update product
+PUT http://localhost:3000/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Air Max 90",
+  "price": 180
+}
+
+### Delete product
+DELETE http://localhost:3000/api/products/1
+
+# ORDERS
+
+### Create order
+POST http://localhost:3000/api/orders
+Content-Type: application/json
+
+{
+  "customerId": 1,
+  "total": 200
+}
+
+### Get all orders
+GET http://localhost:3000/api/orders
+
+### Get order by ID
+GET http://localhost:3000/api/orders/1
+
+### Update order
+PUT http://localhost:3000/api/orders/1
+Content-Type: application/json
+
+{
+  "total": 250
+}
+
+### Delete order
+DELETE http://localhost:3000/api/orders/1
+
+# ORDER ITEMS
+
+### Create order item
+POST http://localhost:3000/api/orderitems
+Content-Type: application/json
+
+{
+  "orderId": 1,
+  "productId": 1,
+  "quantity": 2
+}
+
+### Get all order items
+GET http://localhost:3000/api/orderitems
+
+### Get order item by ID
+GET http://localhost:3000/api/orderitems/1
+
+### Update order item
+PUT http://localhost:3000/api/orderitems/1
+Content-Type: application/json
+
+{
+  "quantity": 5
+}
+
+### Delete order item
+DELETE http://localhost:3000/api/orderitems/1

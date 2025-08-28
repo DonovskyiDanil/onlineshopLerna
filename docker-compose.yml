@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:latest
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: onlinestore
+    ports:
+      - "5432:5432"
+    volumes:
+      - onlineshop-lerna-v20_db-data:/var/lib/postgresql/data 
+          
+volumes:
+  onlineshop-lerna-v20_db-data:
+    external: true 
